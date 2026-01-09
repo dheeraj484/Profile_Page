@@ -1,0 +1,70 @@
+html{
+    scroll-behavior: smooth;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: steelblue;
+    background:radial-gradient(whitesmoke,rgb(1, 53, 95));
+    height: 100vh;
+}
+.header{
+    background-color:rgb(9, 16, 22);
+    color: whitesmoke;
+    text-align: center;
+    padding: 0.5rem;
+    font-family: Arial, Helvetica, sans-serif;    
+    position: fixed;
+    top: 0;
+    width:100%;
+    border-bottom:5px solid black;
+}
+nav{
+    background-color: rgba(255, 106, 0, 0.52);
+    text-align: center;
+    word-spacing: 2em;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 700;
+    padding: 0.3em;
+    position:fixed;
+    top: 55px;
+    width: 100%;
+}
+.content{
+    padding: 7em;
+    display: flex;
+    flex-direction:column;
+    gap: 7em;
+    justify-content: center;
+    margin-left: 11em;
+
+}
+figure{
+    text-align: center;
+    margin-left: 1em;
+    padding-bottom: 3em;
+    border: 0.3em solid;
+    border-radius: 7%;
+    background:linear-gradient(steelblue,whitesmoke);
+    margin-right: 13em;
+    
+}
+img{
+    margin-top: 5%;
+    border: 6px double;
+    border-radius: 50%;
+}
+footer{
+    background-color: rgb(14, 40, 53);
+    color: whitesmoke;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 0.3em;
+    position:fixed;
+    bottom: 0;
+    width: 100%;
+
+}
